@@ -1,0 +1,7 @@
+venv/
+data/Training/
+data/Testing/
+models/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
